@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ENYI MOTORS | Accesorios, cascos y complementos para motocicletas</title>
+<link rel="icon" href="assets/pulpo-small.png">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="description" content="Catálogo de accesorios de lujo, cascos y complementos para motocicletas. Arma tu pedido y envíalo por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"></head><body>
+<header><div class="wrap"><div class="bar">
+<button class="ic burger" id="bg" aria-label="Menú">☰</button>
+<button class="logo" data-go="home" aria-label="ENYI MOTORS, inicio"><img src="assets/pulpo-small.png" alt="" width="48" height="41"><span><b>ENYI</b> <i>MOTORS</i></span></button>
+<nav><button data-go="home">Inicio</button><button data-go="cat">Catálogo</button><button data-go="cat" data-c="Cascos">Cascos</button><button data-go="contact">Contacto</button></nav>
+<div class="sp"></div><div class="search"><input id="q" type="search" placeholder="Buscar producto, marca o modelo" aria-label="Buscar"></div>
+<button class="ic" id="sb" aria-label="Buscar" style="display:none">🔍</button>
+<button class="ic" id="cb" aria-label="Abrir carrito">🛒<span class="cnt" id="cc">0</span></button>
+<button class="btn o" id="hw" style="padding:0 14px">WhatsApp</button>
+</div>
+<div class="mnav" id="mn" hidden><nav><button data-go="home">Inicio</button><button data-go="cat">Catálogo</button><button data-go="cat" data-c="Cascos">Cascos</button><button data-go="cat" data-c="Protectores">Protectores</button><button data-go="contact">Contacto</button></nav><input id="q2" type="search" placeholder="Buscar producto, marca o modelo" aria-label="Buscar" style="margin:6px 0 12px"></div>
+</div></header>
+<main id="app" class="wrap"></main>
+<footer><div class="wrap g" id="ft"></div></footer>
+<button class="wa" id="fw" aria-label="Escribir por WhatsApp">WhatsApp</button>
+<div class="sheet" id="sh"></div>
+<aside class="drawer" id="dr" aria-label="Carrito"><div class="dh"><h2>Tu carrito</h2><button class="btn o" id="cx">Cerrar</button></div><div class="db" id="cl"></div><div class="df" id="cf"></div></aside>
+<script src="js/config.js"></script>
+<script src="js/catalogo.js"></script>
+<script src="js/app.js"></script></body></html>
